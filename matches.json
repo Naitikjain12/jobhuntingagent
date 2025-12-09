@@ -1,0 +1,146 @@
+[
+  {
+    "description": "Senior C++ Developer \u2013 Mumbai A leading trading & investment firm is looking for an experienced C++ Developer to join its core engineering team. This role is ideal for someone who enjoys solving complex systems problems, building high-performance infrastructure, and working closely with quants and traders in a fast-paced environment. Day to day role \u2022 Designing and enhancing low-latency trading and market-data systems \u2022 Building high-throughput components for order execution, risk controls, and\u2026",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNHZheDFQYlU4QkdWZGVROWZIRzd1ZyIsImkiOiI1NDk3MTM2NDM1In0.E5D_e05BZAtg_ZCO76f0sWFI5hb4HQ8fsWWBtEtMNF8",
+    "company": {
+      "display_name": "Aquis Search",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "IT Jobs"
+    },
+    "title": "C++ developer",
+    "redirect_url": "https://www.adzuna.in/land/ad/5497136435?se=4vax1PbU8BGVdeQ9fHG7ug&utm_medium=api&utm_source=e63da9cf&v=45237F1727BC18B7FAD495D72B3384F7B6DDE63D",
+    "id": "5497136435",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_is_predicted": "0",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "India",
+      "area": [
+        "India"
+      ]
+    },
+    "created": "2025-11-15T11:01:45Z",
+    "resume_file": "Resume_for_Aquis_Search.docx"
+  },
+  {
+    "title": "C++ Developer",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTUyODAxMjkwNiIsInMiOiI0dmF4MVBiVThCR1ZkZVE5ZkhHN3VnIn0._8wDkuQ65mW7P-u1MgRZ4gtb5SqcOuDcKv-0utU8jqU",
+    "company": {
+      "display_name": "Sosuv Consulting",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "tag": "it-jobs",
+      "label": "IT Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "description": "Job Description: C++ Developer Company Profile: We are a technology firm in the UK, and India focussed on the financial services domain. Our clients are the world's major fintech players. We are looking for intelligent, talented and motivated individuals who are up for a challenge and believe in our vision. We are an equal opportunity employer. We value diversity and inclusion and encourage all qualified individuals to apply. We're looking for exceptional C++ Developers who are passionate about\u2026",
+    "salary_is_predicted": "0",
+    "location": {
+      "display_name": "Bangalore, Karnataka",
+      "area": [
+        "India",
+        "Karnataka",
+        "Bangalore"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "created": "2025-12-05T01:28:54Z",
+    "id": "5528012906",
+    "redirect_url": "https://www.adzuna.in/land/ad/5528012906?se=4vax1PbU8BGVdeQ9fHG7ug&utm_medium=api&utm_source=e63da9cf&v=CD1E09F3CFA36CEEF8B88C9813BCC1041F140729",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "resume_file": "Resume_for_Sosuv_Consulting.docx"
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNHZheDFQYlU4QkdWZGVROWZIRzd1ZyIsImkiOiI1NTE4NzY5OTU0In0.xJMuHt94JaE__rk7j4bDy_i8EU-oKhUsNz9tp_anKB0",
+    "description": "Hi Candidate, Greetings for the day I am hiring some Urgent C++ Developer with experience between 6-9 Years for Bangalore Location. Kindly find the JD mentioned below. Job Description About the Company: We are a dynamic and forward-thinking organization dedicated to delivering innovative technology solutions that empower businesses to succeed. Our team thrives on leveraging cutting-edge technologies to create impactful and scalable solutions for our clients. We foster a collaborative, inclusive\u2026",
+    "category": {
+      "label": "IT Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "it-jobs"
+    },
+    "company": {
+      "display_name": "The Glove",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "C++ Developer",
+    "id": "5518769954",
+    "redirect_url": "https://www.adzuna.in/land/ad/5518769954?se=4vax1PbU8BGVdeQ9fHG7ug&utm_medium=api&utm_source=e63da9cf&v=0C7770DB146C7B5A72B0D563BFC898BE5080EC51",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_is_predicted": "0",
+    "created": "2025-11-29T10:09:45Z",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "India",
+        "Karnataka",
+        "Bangalore"
+      ],
+      "display_name": "Bangalore, Karnataka"
+    },
+    "resume_file": "Resume_for_The_Glove.docx"
+  },
+  {
+    "salary_is_predicted": "0",
+    "created": "2025-12-06T01:25:47Z",
+    "location": {
+      "display_name": "Pune, Maharashtra",
+      "area": [
+        "India",
+        "Maharashtra",
+        "Pune"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "contract_time": "full_time",
+    "latitude": 18.5062,
+    "id": "5529804144",
+    "redirect_url": "https://www.adzuna.in/land/ad/5529804144?se=4vax1PbU8BGVdeQ9fHG7ug&utm_medium=api&utm_source=e63da9cf&v=CBA3CF1182318C0CD17CF427ED2C834E451FA281",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 73.84735,
+    "title": "C++ Developer",
+    "company": {
+      "display_name": "Persistent Systems",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "category": {
+      "label": "IT Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "it-jobs"
+    },
+    "description": "About Position: We are seeking a talented C++ with Lunix OS. The ideal candidate will be responsible for developing scalable web applications, integrating backend services, and ensuring seamless user experiences . Role: C++ Developer Location: Pune Experience: 3 to 5 Years Job Type: Full Time Employment What You'll Do: 34 years of hands-on experience in C/C++ development on Linux platforms. Good working knowledge of IBM MQ and DB2. Familiarity with SCM tools like JIRA, Statsh, Fisheye. Excellen\u2026",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTUyOTgwNDE0NCIsInMiOiI0dmF4MVBiVThCR1ZkZVE5ZkhHN3VnIn0.aJxj2IsbXISZttH95eFK4btETuv9P5ps4Ph-JGtGoGY",
+    "resume_file": "Resume_for_Persistent_Systems.docx"
+  },
+  {
+    "salary_is_predicted": "0",
+    "created": "2025-11-19T08:21:19Z",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "India",
+      "area": [
+        "India"
+      ]
+    },
+    "redirect_url": "https://www.adzuna.in/land/ad/5502715498?se=4vax1PbU8BGVdeQ9fHG7ug&utm_medium=api&utm_source=e63da9cf&v=968E8AB51C37785BACE48F3520670BFC70180345",
+    "id": "5502715498",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "title": "C++ Developer",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "ACL Digital"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTUwMjcxNTQ5OCIsInMiOiI0dmF4MVBiVThCR1ZkZVE5ZkhHN3VnIn0.vdbE-sdfTjamO3rIEH8yqGKmmPD-7Tun2Sp8oqRijmQ",
+    "description": "Hi All We are looking for C++ Developer's for Bangalore Location. Work Experience : 6 Years - 10 Years Individual contributor role \u2013 No management experience required. Mandatory \u2013 hands on C++17, Oracle SQL(19), REST APIs, Webservices. Excellent debugging skills, including core analysis. Experience using STLs (Standard Template Libraries) in C++ Experience using Smart Pointers in C++ Experience working in Open Backend (OBE) env will be a big plus Should be able to own from Design to Implementat\u2026",
+    "category": {
+      "tag": "it-jobs",
+      "label": "IT Jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "resume_file": "Resume_for_ACL_Digital.docx"
+  }
+]
